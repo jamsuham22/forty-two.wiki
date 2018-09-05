@@ -1,8 +1,0 @@
-# Welcome to the forty-two wiki!
-42 is the answer to life, the universe and everything else.
-
-# FortyTwoPx
-
-[FortyTwoPx Heroku]() (this link doesn't work yet ha!)
-
-+ [Schema](schema)
