@@ -8,7 +8,7 @@ Welcome to the forty-two wiki!
 [FortyTwoPx Heroku]() (this link doesn't work yet ha!)
 
 + [Schema](Schema)
-+ [Sample State](https://github.com/jamsuham22/forty-two/wiki/Sample-State)
++ [Sample State](SampleState)
 + [MVP List](MVPList)
 + [Frontend Routes](FrontendRoutes)
 + [Backend Routes](BackendRoutes)
