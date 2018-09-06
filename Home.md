@@ -9,3 +9,6 @@ Welcome to the forty-two wiki!
 
 + [Schema](Schema)
 + [Sample State](https://github.com/jamsuham22/forty-two/wiki/Sample-State)
++ [MVP List](MVPList)
++ [Frontend Routes](FrontendRoutes)
++ [Backend Routes](BackendRoutes)
