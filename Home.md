@@ -7,4 +7,5 @@ Welcome to the forty-two wiki!
 
 [FortyTwoPx Heroku]() (this link doesn't work yet ha!)
 
-+ [Schema](schema)
++ [Schema](Schema)
++ [Sample State](Sample State)
