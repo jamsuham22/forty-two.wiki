@@ -5,7 +5,7 @@ Welcome to the forty-two wiki!
 
 # FortyTwoPx
 
-[FortyTwoPx Heroku]() (this link doesn't work yet ha!)
+[FortyTwoPx Heroku](https://fortytwopx.herokuapp.com/) Live!
 
 + [Schema](Schema)
 + [Sample State](https://github.com/jamsuham22/forty-two/wiki/Sample-State)
